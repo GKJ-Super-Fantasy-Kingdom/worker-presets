@@ -2,6 +2,14 @@
 
 Save named staffing layouts for a kingdom run and switch between them from a building’s job assignment panel. Preview each change before applying it through the game’s own worker controls.
 
+## Installation
+
+Get the released mod from [Thunderstore](https://thunderstore.io/c/super-fantasy-kingdom/p/GKJ/WorkerPresets/).
+
+Install **Worker Presets** from the Super Fantasy Kingdom community in your Thunderstore-compatible mod manager, then launch the game with that profile.
+
+For manual installation, install [BepInExPack](https://thunderstore.io/c/super-fantasy-kingdom/p/BepInEx/BepInExPack/) and [HideManagerGameObject Config](https://thunderstore.io/c/super-fantasy-kingdom/p/BepInEx/HideManagerGameObject_Config/). Copy `plugins/WorkerPresets.dll` from the ZIP to `BepInEx/plugins/GKJ-WorkerPresets/WorkerPresets.dll`.
+
 ## Features
 
 - Start with **Layout 1** and **Layout 2**. Select **Add layout** to create more, and use **Previous** and **Next** to browse them.
@@ -17,14 +25,6 @@ Save named staffing layouts for a kingdom run and switch between them from a bui
 3. Choose **Preview layout**. Check the plot, the **Now** and **After** columns, and any shortage. You can apply a layout with more jobs than available people. The game assigns the staff it has.
 4. Select **Apply** with the displayed change count to confirm. **Back** leaves staffing as it was and returns one screen at a time.
 
-## Screenshots
-
-![Human Worker Presets at 1× showing the saved Harvest layout.](docs/screenshots/current/human-layout-1x.png)
-
-![Undead Worker Presets showing the saved Harvest layout.](docs/screenshots/current/undead-layout.png)
-
-![Undead staffing preview at 1.5× showing the proposed assignment and controller focus on Apply.](docs/screenshots/current/undead-preview-1p5x.png)
-
 ## Compatibility
 
 Supports Super Fantasy Kingdom **0.8.070** in Human and Undead kingdoms. Compatible with the other [GKJ mods](https://thunderstore.io/c/super-fantasy-kingdom/p/GKJ/).
@@ -35,11 +35,34 @@ Supports Super Fantasy Kingdom **0.8.070** in Human and Undead kingdoms. Compati
 
 - These community mods can share the same profile. [Achievement Enabler](https://thunderstore.io/c/super-fantasy-kingdom/p/ownlyme/AchievementEnabler/), [Bakery Uses Wheat](https://thunderstore.io/c/super-fantasy-kingdom/p/ownlyme/BakeryUsesWheat/), [More Relics](https://thunderstore.io/c/super-fantasy-kingdom/p/ownlyme/MoreRelics/), [Right Click Skip](https://thunderstore.io/c/super-fantasy-kingdom/p/ownlyme/RightClickSkip/), and [Tavern Food Priorities](https://thunderstore.io/c/super-fantasy-kingdom/p/ownlyme/TavernFoodPriorities/).
 
-## Installation
+## Screenshots
 
-Install **Worker Presets** from the Super Fantasy Kingdom community in your Thunderstore-compatible mod manager, then launch the game with that profile.
+![Human Worker Presets at 1× showing the saved Harvest layout.](docs/screenshots/current/human-layout-1x.png)
 
-For manual installation, install [BepInExPack](https://thunderstore.io/c/super-fantasy-kingdom/p/BepInEx/BepInExPack/) and [HideManagerGameObject Config](https://thunderstore.io/c/super-fantasy-kingdom/p/BepInEx/HideManagerGameObject_Config/). Copy `plugins/WorkerPresets.dll` from the ZIP to `BepInEx/plugins/GKJ-WorkerPresets/WorkerPresets.dll`.
+![Undead Worker Presets showing the saved Harvest layout.](docs/screenshots/current/undead-layout.png)
+
+![Undead staffing preview at 1.5× showing the proposed assignment and controller focus on Apply.](docs/screenshots/current/undead-preview-1p5x.png)
+
+## Development
+
+Set the build inputs in the [contributor guide](CONTRIBUTING.md#build-and-test) before running the build or package commands.
+
+Build the [mod project](WorkerPresets.csproj) against the installed game and BepInEx profile. Set the MSBuild properties documented in the project when your install paths differ. See the [tests](tests) for available checks.
+
+~~~powershell
+dotnet build WorkerPresets.csproj -c Release
+python package.py
+~~~
+
+The [Thunderstore player guide](thunderstore/README.md) supplies the packaged README.
+
+## Contributing
+
+See the [contributing guide](CONTRIBUTING.md) for workflow and issue reports.
+
+## License and Credits
+
+See the [repository license](LICENSE) for the mod code. Game assets retain their respective ownership.
 
 ## Support
 

@@ -41,10 +41,11 @@ def run_mono(game, core, exe, arguments):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--game", type=Path, default=Path(r"D:\SteamLibrary\steamapps\common\Super Fantasy Kingdom"))
-    parser.add_argument("--profile", type=Path, default=Path(os.environ["APPDATA"]) /
-                        "Thunderstore Mod Manager/DataFolder/SuperFantasyKingdom/profiles/Worker Presets Dev")
+    parser.add_argument("--game", type=Path, default=os.environ.get("GameDir") or None)
+    parser.add_argument("--profile", type=Path, default=os.environ.get("ProfileDir") or None)
     args = parser.parse_args()
+    if args.game is None or args.profile is None:
+        parser.error("set GameDir and ProfileDir or pass --game and --profile")
     version = json.loads((ROOT / "thunderstore/manifest.json").read_text())["version_number"]
     game = args.game.resolve()
     core = args.profile.resolve() / "BepInEx/core"

@@ -1,10 +1,10 @@
 <Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
+    <SfkNeedsGame>true</SfkNeedsGame>
+    <SfkNeedsLoader>true</SfkNeedsLoader>
     <OutputType>Exe</OutputType>
     <TargetFramework>net8.0</TargetFramework>
-    <GameDir Condition="'$(GameDir)' == ''">D:\SteamLibrary\steamapps\common\Super Fantasy Kingdom</GameDir>
     <ManagedDir>$(GameDir)\Super Fantasy Kingdom_Data\Managed</ManagedDir>
-    <ProfileDir Condition="'$(ProfileDir)' == ''">$(APPDATA)\Thunderstore Mod Manager\DataFolder\SuperFantasyKingdom\profiles\Worker Presets Dev</ProfileDir>
   </PropertyGroup>
   <ItemGroup>
     <Compile Remove="Native/**/*.cs" />
