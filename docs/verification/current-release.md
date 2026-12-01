@@ -1,19 +1,21 @@
 # Current release
 
-Package `WorkerPresets`. Source manifest version `0.1.5`.
+- Status — Local package verified.
+- Package — WorkerPresets 0.1.6
+- Game — Super Fantasy Kingdom 0.8.071
+- ZIP filename — WorkerPresets-0.1.6.zip
+- ZIP SHA-256 — 54fccffee2518cfd01b8ec6e2aa6fc511422ed383ba710877a0757479acde7ca
+- DLL SHA-256 — b31c595428b825e0688dbdd8d04a7cf142caa5b98fc9bfe538e241a56840c438
+- Verified on — 2026-12-01
+- Evidence scope — Installed game checks, package verification and managed-code equivalence with the live-tested candidate.
 
 ## Build and package inputs
 
-- C# project and checks. [WorkerPresets.csproj](../../WorkerPresets.csproj) · [tests](../../tests)
-- Package manifest, icon, and recipe. [thunderstore/manifest.json](../../thunderstore/manifest.json) · [thunderstore/icon.png](../../thunderstore/icon.png) · [package.py](../../package.py)
-- Packaged README source. [thunderstore/README.md](../../thunderstore/README.md)
-- Approved screenshots. [docs/screenshots](../../docs/screenshots)
-- Working source license. [LICENSE](../../LICENSE)
-- Existing release and test receipts. [docs/release-verification/0.1.5.md](../../docs/release-verification/0.1.5.md) · [docs/store-listing-verification.md](../../docs/store-listing-verification.md)
+- [Build project](../../WorkerPresets.csproj), [package recipe](../../package.py), [manifest](../../thunderstore/manifest.json), [player guide](../../thunderstore/README.md), and [icon](../../thunderstore/icon.png).
+- Source revision 8ce713fee36d44568e8bb6432c43edcadd5e323d. The package was built from an isolated clean revision against Steam build 27039786 and the BepInEx 5 loader.
 
-## Release record
+## Verification
 
-- Verified public version `0.1.5` in Super Fantasy Kingdom → Mods. [Thunderstore listing](https://thunderstore.io/c/super-fantasy-kingdom/p/GKJ/WorkerPresets/)
-- Source tag `v0.1.5` at `267e498280a7f1bd31604f309f61e8ad1660cb23`. [GitHub tag](https://github.com/GKJ-Super-Fantasy-Kingdom/worker-presets/tree/v0.1.5)
-- Exact public ZIP SHA-256 `7da685aa154daa177e10efaf10e6575f8dfb6e8cacb7df10107a5546822973d1`.
-- Packaged DLL SHA-256 `b6ff78bfb2d08cfe05f9bf402027be9ff92f4ae0154aa6210e5dcdf8aad93e06`.
+- Checked manifest, plugin name and version, archive member inventory, icon, README and license bytes.
+- Compared the release DLL with the candidate. Managed signatures, method bodies, exception handlers, dependency references, and embedded resources matched after allowing for version metadata.
+- The prior-version DLL loaded in the combined Human and Undead gameplay and Continue checks.
