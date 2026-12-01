@@ -10,7 +10,7 @@ using UnityEngine;
 
 namespace WorkerPresets
 {
-    [BepInPlugin("gkj.sfk.workerpresets", "Worker Presets", "0.1.5")]
+    [BepInPlugin("gkj.sfk.workerpresets", "Worker Presets", "0.1.6")]
     public sealed class Plugin : BaseUnityPlugin
     {
         private Harmony patches;
@@ -22,6 +22,15 @@ namespace WorkerPresets
 
         private void Awake()
         {
+            const string testedGameVersion = "0.8.071";
+            var runningGameVersion = UnityEngine.Application.version;
+            if (!System.Version.TryParse(runningGameVersion, out var gameVersion) ||
+                gameVersion > new System.Version(testedGameVersion))
+            {
+                Logger.LogWarning($"Super Fantasy Kingdom {runningGameVersion} is untested for this mod. " +
+                    $"Last tested on {testedGameVersion}. If you encounter an issue while playing with this mod, report it at https://github.com/GKJ-Super-Fantasy-Kingdom/worker-presets/issues");
+            }
+
             patches = new Harmony("gkj.sfk.workerpresets");
             patches.PatchAll(typeof(Plugin).Assembly);
             CityManager.OnBuildingRemoved += Removed;

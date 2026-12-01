@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.6 - 2026-12-01
+
+- Verify compatibility with Super Fantasy Kingdom 0.8.071.
+- Ask players to report an issue only if they encounter a problem while using the mod on an unverified build.
+
 ## 0.1.5
 
 - Restore Worker Presets save and Continue support on game 0.8.070.

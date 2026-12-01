@@ -1,6 +1,6 @@
 {
   "name": "WorkerPresets",
-  "version_number": "0.1.5",
+  "version_number": "0.1.6",
   "website_url": "https://github.com/GKJ-Super-Fantasy-Kingdom/worker-presets",
   "description": "Create and switch between staffing layouts. Preview assignments and worker or carrier shortages before applying.",
   "dependencies": [

@@ -27,6 +27,8 @@ For manual installation, install [BepInExPack](https://thunderstore.io/c/super-f
 
 ## Compatibility
 
+This release was checked in the combined Human and Undead lineup on Super Fantasy Kingdom **0.8.071** (Steam build 27039786).
+
 Supports Super Fantasy Kingdom **0.8.070** in Human and Undead kingdoms. Compatible with the other [GKJ mods](https://thunderstore.io/c/super-fantasy-kingdom/p/GKJ/).
 
 - [Production Bottlenecks](https://thunderstore.io/c/super-fantasy-kingdom/p/GKJ/ProductionBottlenecks/) can still focus the selected Lumberyard when two share the same name.
